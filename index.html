@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RegulAI — Regulatory Intelligence Platform</title>
+    <meta name="description"
+        content="AI-powered Regulatory Simulation and Policy Intelligence Platform for sustainable innovation startups">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/pages.css">
+</head>
+
+<body>
+    <!-- Landing Page (shown first) -->
+    <div id="landing-page" class="landing-page">
+        <header class="landing-header">
+            <div class="landing-logo">
+                <span class="material-symbols-rounded logo-icon">security</span>
+                <span class="logo-text">Regul<span class="accent">AI</span></span>
+            </div>
+            <nav class="landing-nav">
+                <a href="#features">Features</a>
+                <a href="#sdg">SDG Impact</a>
+                <a href="#about">About</a>
+                <button class="btn btn-primary btn-glow" onclick="enterDashboard()">
+                    <span class="material-symbols-rounded">rocket_launch</span>
+                    Launch Platform
+                </button>
+            </nav>
+        </header>
+
+        <section class="hero">
+            <div class="hero-bg-orbs">
+                <div class="orb orb-1"></div>
+                <div class="orb orb-2"></div>
+                <div class="orb orb-3"></div>
+            </div>
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="material-symbols-rounded">auto_awesome</span>
+                    AI-Powered Regulatory Intelligence
+                </div>
+                <h1 class="hero-title">
+                    Navigate <span class="gradient-text">Global Regulations</span><br>
+                    with AI Confidence
+                </h1>
+                <p class="hero-subtitle">
+                    Simulate regulatory outcomes, predict compliance gaps, and optimize SDG impact —
+                    all before you submit a single application.
+                </p>
+                <div class="hero-actions">
+                    <button class="btn btn-primary btn-lg btn-glow" onclick="enterDashboard()">
+                        <span class="material-symbols-rounded">play_arrow</span>
+                        Start Simulation
+                    </button>
+                    <button class="btn btn-outline btn-lg"
+                        onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">
+                        <span class="material-symbols-rounded">explore</span>
+                        Explore Features
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number" data-target="194">0</span>
+                        <span class="stat-label">Countries Covered</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="50000">0</span>
+                        <span class="stat-label">Regulations Indexed</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="17">0</span>
+                        <span class="stat-label">SDG Goals Tracked</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="92">0</span>
+                        <span class="stat-label">% Accuracy Rate</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features-section">
+            <h2 class="section-title">Platform <span class="gradient-text">Capabilities</span></h2>
+            <p class="section-subtitle">Eight powerful AI modules working together to transform regulatory compliance
+            </p>
+            <div class="features-grid">
+                <div class="feature-card" onclick="enterDashboard('simulation')">
+                    <div class="feature-icon" style="--icon-color: var(--teal)"><span
+                            class="material-symbols-rounded">science</span></div>
+                    <h3>Regulatory Simulation</h3>
+                    <p>Simulate regulatory outcomes across jurisdictions before submitting applications</p>
+                </div>
+                <div class="feature-card" onclick="enterDashboard('preapproval')">
+                    <div class="feature-icon" style="--icon-color: var(--blue)"><span
+                            class="material-symbols-rounded">verified</span></div>
+                    <h3>Pre-Approval Intel</h3>
+                    <p>Predict documentation weaknesses and regulatory objections in advance</p>
+                </div>
+                <div class="feature-card" onclick="enterDashboard('roadmap')">
+                    <div class="feature-icon" style="--icon-color: var(--emerald)"><span
+                            class="material-symbols-rounded">map</span></div>
+                    <h3>Compliance Roadmap</h3>
+                    <p>Auto-generated step-by-step compliance guides for each jurisdiction</p>
+                </div>
+                <div class="feature-card" onclick="enterDashboard('stresstest')">
+                    <div class="feature-icon" style="--icon-color: var(--amber)"><span
+                            class="material-symbols-rounded">monitoring</span></div>
+                    <h3>Policy Stress-Test</h3>
+                    <p>Governments can test draft regulations' impact on innovation ecosystems</p>
+                </div>
+                <div class="feature-card" onclick="enterDashboard('sdg')">
+                    <div class="feature-icon" style="--icon-color: var(--green)"><span
+                            class="material-symbols-rounded">eco</span></div>
+                    <h3>SDG Optimization</h3>
+                    <p>Dynamic sustainability scoring with actionable improvement strategies</p>
+                </div>
+                <div class="feature-card" onclick="enterDashboard('alerts')">
+                    <div class="feature-icon" style="--icon-color: var(--red)"><span
+                            class="material-symbols-rounded">notifications_active</span></div>
+                    <h3>Cross-Border Alerts</h3>
+                    <p>Real-time policy updates and conflict detection across borders</p>
+                </div>
+                <div class="feature-card" onclick="enterDashboard('ai-ceo')">
+                    <div class="feature-icon" style="--icon-color: var(--purple)"><span
+                            class="material-symbols-rounded">smart_toy</span></div>
+                    <h3>AI CEO Advisor</h3>
+                    <p>Chat with an AI regulatory strategist trained on global compliance data</p>
+                </div>
+                <div class="feature-card" onclick="enterDashboard('dashboard')">
+                    <div class="feature-icon" style="--icon-color: var(--cyan)"><span
+                            class="material-symbols-rounded">dashboard</span></div>
+                    <h3>Intelligence Hub</h3>
+                    <p>Unified dashboard with real-time metrics, analytics, and actionable insights</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="sdg" class="sdg-section">
+            <h2 class="section-title">Aligned with <span class="gradient-text">UN SDGs</span></h2>
+            <p class="section-subtitle">Our platform directly supports multiple Sustainable Development Goals</p>
+            <div class="sdg-grid">
+                <div class="sdg-card" style="--sdg-color: #E5243B">
+                    <span class="sdg-number">9</span>
+                    <span class="sdg-name">Industry & Innovation</span>
+                </div>
+                <div class="sdg-card" style="--sdg-color: #DD1367">
+                    <span class="sdg-number">10</span>
+                    <span class="sdg-name">Reduced Inequalities</span>
+                </div>
+                <div class="sdg-card" style="--sdg-color: #FD9D24">
+                    <span class="sdg-number">11</span>
+                    <span class="sdg-name">Sustainable Cities</span>
+                </div>
+                <div class="sdg-card" style="--sdg-color: #BF8B2E">
+                    <span class="sdg-number">12</span>
+                    <span class="sdg-name">Responsible Consumption</span>
+                </div>
+                <div class="sdg-card" style="--sdg-color: #3F7E44">
+                    <span class="sdg-number">13</span>
+                    <span class="sdg-name">Climate Action</span>
+                </div>
+                <div class="sdg-card" style="--sdg-color: #19486A">
+                    <span class="sdg-number">16</span>
+                    <span class="sdg-name">Peace & Justice</span>
+                </div>
+                <div class="sdg-card" style="--sdg-color: #19486A">
+                    <span class="sdg-number">17</span>
+                    <span class="sdg-name">Partnerships</span>
+                </div>
+            </div>
+        </section>
+
+        <footer class="landing-footer">
+            <p>© 2026 RegulAI — AI-Powered Regulatory Intelligence Platform</p>
+            <p class="footer-sub">Built for the AI SDG Hackathon • Accelerating Sustainable Innovation Globally</p>
+        </footer>
+    </div>
+
+    <!-- App Shell (Dashboard) -->
+    <div id="app-shell" class="app-shell hidden">
+        <!-- Sidebar -->
+        <aside id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <span class="material-symbols-rounded logo-icon">security</span>
+                <span class="logo-text">Regul<span class="accent">AI</span></span>
+                <button class="sidebar-toggle" onclick="toggleSidebar()">
+                    <span class="material-symbols-rounded">menu</span>
+                </button>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#dashboard" class="nav-item active" data-page="dashboard">
+                    <span class="material-symbols-rounded">dashboard</span>
+                    <span class="nav-label">Dashboard</span>
+                </a>
+                <a href="#simulation" class="nav-item" data-page="simulation">
+                    <span class="material-symbols-rounded">science</span>
+                    <span class="nav-label">Simulation</span>
+                </a>
+                <a href="#preapproval" class="nav-item" data-page="preapproval">
+                    <span class="material-symbols-rounded">verified</span>
+                    <span class="nav-label">Pre-Approval</span>
+                </a>
+                <a href="#roadmap" class="nav-item" data-page="roadmap">
+                    <span class="material-symbols-rounded">map</span>
+                    <span class="nav-label">Roadmap</span>
+                </a>
+                <a href="#stresstest" class="nav-item" data-page="stresstest">
+                    <span class="material-symbols-rounded">monitoring</span>
+                    <span class="nav-label">Stress Test</span>
+                </a>
+                <a href="#sdg" class="nav-item" data-page="sdg-page">
+                    <span class="material-symbols-rounded">eco</span>
+                    <span class="nav-label">SDG Engine</span>
+                </a>
+                <a href="#alerts" class="nav-item" data-page="alerts">
+                    <span class="material-symbols-rounded">notifications_active</span>
+                    <span class="nav-label">Alerts</span>
+                </a>
+                <a href="#ai-ceo" class="nav-item" data-page="ai-ceo">
+                    <span class="material-symbols-rounded">smart_toy</span>
+                    <span class="nav-label">AI CEO</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <button class="theme-toggle" onclick="toggleTheme()">
+                    <span class="material-symbols-rounded" id="theme-icon">dark_mode</span>
+                    <span class="nav-label">Dark Mode</span>
+                </button>
+                <button class="nav-item" onclick="exitDashboard()">
+                    <span class="material-symbols-rounded">logout</span>
+                    <span class="nav-label">Exit</span>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Top Bar -->
+        <header class="topbar">
+            <button class="mobile-menu-btn" onclick="toggleSidebar()">
+                <span class="material-symbols-rounded">menu</span>
+            </button>
+            <div class="topbar-search">
+                <span class="material-symbols-rounded">search</span>
+                <input type="text" placeholder="Search regulations, countries, frameworks...">
+            </div>
+            <div class="topbar-actions">
+                <button class="icon-btn" title="Notifications">
+                    <span class="material-symbols-rounded">notifications</span>
+                    <span class="badge">3</span>
+                </button>
+                <button class="icon-btn" title="Settings">
+                    <span class="material-symbols-rounded">settings</span>
+                </button>
+                <div class="user-avatar">
+                    <span class="material-symbols-rounded">person</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main id="main-content" class="main-content">
+            <!-- Pages will be injected here by JavaScript -->
+        </main>
+    </div>
+
+    <!-- AI CEO Chat Widget (floating) -->
+    <div id="ai-chat-widget" class="ai-chat-widget hidden">
+        <button class="chat-fab" onclick="toggleChatWidget()">
+            <span class="material-symbols-rounded">smart_toy</span>
+        </button>
+        <div class="chat-popup" id="chat-popup">
+            <div class="chat-popup-header">
+                <div class="chat-popup-title">
+                    <span class="material-symbols-rounded">smart_toy</span>
+                    <div>
+                        <h4>AI CEO Advisor</h4>
+                        <span class="online-status">Online</span>
+                    </div>
+                </div>
+                <button onclick="toggleChatWidget()" class="chat-close-btn">
+                    <span class="material-symbols-rounded">close</span>
+                </button>
+            </div>
+            <div class="chat-popup-messages" id="chat-popup-messages">
+                <div class="chat-message bot-message">
+                    <p>Hello! I'm your AI Regulatory CEO. I can help you navigate complex regulations, assess compliance
+                        risks, and optimize your strategy for any market. How can I help you today?</p>
+                </div>
+            </div>
+            <div class="chat-popup-input">
+                <input type="text" id="chat-popup-input" placeholder="Ask about regulations..."
+                    onkeydown="if(event.key==='Enter')sendChatMessage()">
+                <button onclick="sendChatMessage()">
+                    <span class="material-symbols-rounded">send</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/utils.js"></script>
+    <script src="js/pages.js"></script>
+    <script src="js/pages2.js"></script>
+    <script src="js/pages3.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

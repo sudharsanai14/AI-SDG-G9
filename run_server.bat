@@ -1,0 +1,6 @@
+@echo off
+echo Installing dependencies...
+pip install -r backend/requirements.txt
+echo Starting RegulAI Backend Server...
+python backend/server.py
+pause
